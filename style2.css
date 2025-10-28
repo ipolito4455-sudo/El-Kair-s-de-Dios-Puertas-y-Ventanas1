@@ -1,0 +1,582 @@
+/* =============================
+   ESTILOS PRINCIPALES - EL KAIROS DE DIOS
+   ============================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 10px;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f8f9fa;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* =============================
+   HEADER Y MENÚ
+   ============================= */
+#header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+}
+
+.header.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.brand h1 {
+  font-size: 2.4rem;
+  color: white;
+}
+
+.brand h1 span {
+  color: #ffd700;
+}
+
+.nav-bar .nav-list ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-bar .nav-list ul li a {
+  font-size: 1.6rem;
+  color: white;
+  transition: color 0.3s;
+  position: relative;
+}
+
+.nav-bar .nav-list ul li a:hover {
+  color: #ffd700;
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.bar {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+/* Hamburger animation when active */
+.hamburger.active .bar:nth-child(1) {
+  transform: rotate(-45deg) translate(-5px, 6px);
+}
+
+.hamburger.active .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active .bar:nth-child(3) {
+  transform: rotate(45deg) translate(-5px, -6px);
+}
+
+/* =============================
+   HERO SECTION
+   ============================= */
+#hero {
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=60') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+}
+
+#hero::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+#hero .container {
+  position: relative;
+  z-index: 1;
+  color: white;
+}
+
+#hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.cta {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background-color: #ffd700;
+  color: #222;
+  font-weight: 600;
+  font-size: 1.8rem;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.cta:hover {
+  background-color: #e0b100;
+}
+
+/* =============================
+   SERVICES
+   ============================= */
+#services {
+  padding: 8rem 5%;
+  background: white;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.8rem;
+  color: #004d73;
+  margin-bottom: 3rem;
+}
+
+.section-title span {
+  color: #ffd700;
+}
+
+.service-top {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.service-top p {
+  font-size: 1.6rem;
+  color: #666;
+  margin-top: 1rem;
+}
+
+.service-bottom {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2.5rem;
+}
+
+.service-item {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.service-item:hover {
+  transform: translateY(-5px);
+}
+
+.service-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.service-item h2 {
+  font-size: 1.9rem;
+  margin: 1rem;
+  color: #004d73;
+}
+
+.service-item p {
+  font-size: 1.5rem;
+  margin: 0 1rem 2rem;
+  color: #555;
+}
+
+/* =============================
+   PROJECTS
+   ============================= */
+#projects {
+  padding: 8rem 5%;
+  background: #f1f3f5;
+}
+
+.project-item {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 3rem;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.project-info {
+  padding: 2rem;
+}
+
+.project-info h1 {
+  font-size: 2rem;
+  color: #004d73;
+}
+
+.project-info h2 {
+  font-size: 1.6rem;
+  color: #666;
+  margin: 0.5rem 0;
+}
+
+.project-info p {
+  color: #555;
+  font-size: 1.4rem;
+}
+
+.project-img img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* =============================
+   ABOUT
+   ============================= */
+#about {
+  padding: 8rem 5%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4rem;
+  align-items: center;
+}
+
+.col-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.col-right {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-img img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.col-right h2 {
+  font-size: 2.2rem;
+  color: #004d73;
+  margin-bottom: 1rem;
+}
+
+.col-right p {
+  font-size: 1.6rem;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+/* =============================
+   CONTACT
+   ============================= */
+#contact {
+  padding: 8rem 5%;
+  background: white;
+}
+
+.contact-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.contact-item {
+  background: #f8f9fa;
+  padding: 2.5rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-item img {
+  width: 70px;
+  margin-bottom: 1rem;
+}
+
+.contact-info h1 {
+  font-size: 1.8rem;
+  color: #004d73;
+}
+
+.contact-info h2, .contact-info a {
+  font-size: 1.4rem;
+  color: #333;
+}
+
+.contact-info a {
+  color: #ffd700;
+}
+
+.contact-info a:hover {
+  color: #e0b100;
+}
+
+/* =============================
+   FOOTER
+   ============================= */
+#footer {
+  background: #004d73;
+  color: white;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+#footer h1 span {
+  color: #ffd700;
+}
+
+#footer h2 {
+  font-size: 1.6rem;
+  margin: 1rem 0;
+}
+
+.social-icon {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.social-item img {
+  width: 40px;
+  filter: grayscale(1);
+  transition: 0.3s;
+}
+
+.social-item:hover img {
+  filter: none;
+}
+
+/* =============================
+   RESPONSIVE DESIGN
+   ============================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .header.container {
+    padding: 1.5rem 3%;
+  }
+  
+  #hero h1 {
+    font-size: 3rem;
+  }
+  
+  .service-bottom {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+  }
+}
+
+/* Mobile and small tablets */
+@media (max-width: 768px) {
+  /* Mobile Navigation */
+  .nav-bar .nav-list ul {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 60%;
+    background-color: rgba(0, 0, 0, 0.95);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: right 0.4s ease;
+    backdrop-filter: blur(10px);
+  }
+
+  .nav-bar .nav-list ul.active {
+    right: 0;
+  }
+
+  .nav-bar .nav-list ul li {
+    margin: 2rem 0;
+  }
+
+  .nav-bar .nav-list ul li a {
+    font-size: 2rem;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  /* Header adjustments */
+  .header.container {
+    padding: 1rem 3%;
+  }
+
+  .brand h1 {
+    font-size: 2rem;
+  }
+
+  /* Hero section */
+  #hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .cta {
+    font-size: 1.6rem;
+    padding: 0.8rem 2rem;
+  }
+
+  /* Sections */
+  #services, #projects, #about, #contact {
+    padding: 6rem 3%;
+  }
+
+  .section-title {
+    font-size: 2.4rem;
+  }
+
+  /* Services */
+  .service-bottom {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  /* Projects */
+  .project-item {
+    margin-bottom: 2rem;
+  }
+
+  .project-info {
+    padding: 1.5rem;
+  }
+
+  /* About */
+  #about {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  /* Contact */
+  .contact-items {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .contact-item {
+    padding: 2rem;
+  }
+}
+
+/* Small mobile devices */
+@media (max-width: 480px) {
+  .brand h1 {
+    font-size: 1.8rem;
+  }
+
+  #hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .nav-bar .nav-list ul {
+    width: 80%;
+  }
+
+  .service-item h2 {
+    font-size: 1.7rem;
+  }
+
+  .service-item p {
+    font-size: 1.4rem;
+  }
+}
+/* ----- Estilos base del menú ----- */
+.nav-list ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-list ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-list ul li a:hover {
+  color: #00bfff;
+}
+
+/* ----- Botón de hamburguesa ----- */
+.hamburger {
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hamburger .bar {
+  width: 25px;
+  height: 3px;
+  background: white;
+  border-radius: 3px;
+}
+
+/* ----- Estilo móvil / tablet ----- */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-list ul {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 200px;
+    background: rgba(0, 0, 0, 0.9);
+    flex-direction: column;
+    text-align: right;
+    padding: 20px;
+    display: none;
+    border-radius: 8px 0 0 8px;
+  }
+
+  .nav-list ul.show {
+    display: flex;
+  }
+
+  .nav-list ul li {
+    margin: 10px 0;
+  }
+}
